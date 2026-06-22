@@ -12,7 +12,7 @@ export interface Tracker {
   created_at: string;
   updated_at: string;
   owner_id: string;
-  password_hash: string | null;
+  has_password: boolean;
   location_count: number;
   last_update: string | null;
 }
