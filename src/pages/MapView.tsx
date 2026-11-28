@@ -1,3 +1,4 @@
+/// <reference types="geojson" />
 import { useEffect, useRef, useState, useCallback } from 'react';
 import { useParams } from 'react-router-dom';
 import mapboxgl from 'mapbox-gl';
